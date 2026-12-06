@@ -583,6 +583,34 @@
       "ta": "Niku Labbafi",
       "description": "Counting the new roads that can be added without shortening the distance from s to t, using BFS from both s and t.",
       "url": "videos/files/graph/niku-labbafi-new-roads-shortest-path-live-coding.mp4"
+    },
+    {
+      "title": "Minimum Spanning Trees — Theory",
+      "topic": "Minimum Spanning Trees",
+      "ta": "Mobina Hassanzadeh",
+      "description": "MST concepts and properties, the cut and cycle properties, and step-by-step walkthroughs of Kruskal's and Prim's algorithms.",
+      "url": "videos/files/mst/mobina-hassanzadeh-mst-kruskal-prim-theory.mp4"
+    },
+    {
+      "title": "Building Roads Between Villages — Live Coding",
+      "topic": "Minimum Spanning Trees",
+      "ta": "Javad Faraji",
+      "description": "Connecting all villages at minimum cost when some roads already exist, using Kruskal's algorithm with union-find, debugged step by step.",
+      "url": "videos/files/mst/javad-faraji-village-roads-kruskal-live-coding.mp4"
+    },
+    {
+      "title": "Spanning Tree with Maximum Degree & MST with Exactly k Capital Roads",
+      "topic": "Minimum Spanning Trees",
+      "ta": "Taraneh Abdollahi",
+      "description": "Two Kruskal problems with interactive visualizers: building a spanning tree whose largest vertex degree is as large as possible, and finding an MST with exactly k edges at the capital using a penalty and binary search (the \"Aliens trick\").",
+      "url": "videos/files/mst/taraneh-abdollahi-max-degree-tree-k-capital-roads.mp4"
+    },
+    {
+      "title": "Bellman-Ford — Theory & Live Coding",
+      "topic": "Single-Source Shortest Paths",
+      "ta": "Javad Faraji",
+      "description": "Shortest paths with negative edge weights: why Dijkstra fails, the correctness proof of Bellman-Ford, detecting negative cycles, and an implementation in C++.",
+      "url": "videos/files/sssp/javad-faraji-bellman-ford-theory-live-coding.mp4"
     }
   ]
 }
